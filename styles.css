@@ -1,0 +1,28 @@
+body {
+    width: 500px;
+    margin: 0 auto;
+}
+p {
+    border: 32px;
+    padding: 12px;
+    
+
+}
+#DIV-ONE{
+    background-color: red;
+    border: 2px solid rebeccapurple;
+
+    margin: 12px;
+}
+.DIV-TWO  {
+    background-color: blue;
+    border: 2px solid red;
+    
+}
+.DIV-THREE {
+    width: 50%;
+
+    border: 2px solid blue;
+    margin: 48px 0 48px auto;
+    
+}
